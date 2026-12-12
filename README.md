@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Name** | Khurram Shahzad |
+| **Name** | Muhammad Waseem|
 | **Roll number** | YOUR ROLL NUMBER |
 | **Class** | HCCDA-AI, Batch 02 |
 
